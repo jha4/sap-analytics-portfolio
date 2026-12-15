@@ -1,61 +1,16 @@
-# SAP Datasphere Analytics Portfolio
+# SAP Analytics & BI Portfolio
 
-Three analytics scenarios built with SAP sample data: workforce reporting, actual-versus-budget analysis, and sales performance. The project covers data modeling, calculated KPIs, data-quality checks, and interpretation of results.
+This repository contains two projects, kept separate for portfolio presentation.
 
-**Stack:** SAP Datasphere · SAP Analytics Cloud · Graphical Fact Views · Analytic Models · CSV · CSN/JSON
+## [Project 1 — SAP Datasphere + SAP Analytics Cloud](Project%201/README.md)
+Workforce, Finance Actual vs Budget, and Sales Performance analytics using SAP Datasphere and SAP Analytics Cloud.
 
-## My contribution
+Original source: [zzzer0-wav/sap-analytics-portfolio](https://github.com/zzzer0-wav/sap-analytics-portfolio)
 
-Built the HR and Finance views and analytic models, configured joins and text filters, and checked results against the source data. Extended an existing Sales tutorial model and SAC Story with order KPIs, monthly trends, and country analysis.
+## [Project 2 — SAP BI × AI Portfolio](Project%202/README.md)
+SAP Analytics Cloud AI widgets, SAP MCP servers, Intelligence Portal, SAC migration automation, Datasphere-to-Snowflake integration, Internal CRM, and A/B testing case studies.
 
-| Scenario | Main result | Details |
-| --- | --- | --- |
-| HR | 1,170 active employees on 31 Dec 2021 under the defined rule; 24 unmatched personal-data records identified | [Model, formulas & checks](docs/hr.md) |
-| Finance | Distinguished missing budget records from recorded zeros before calculating variance | [Model, formulas & checks](docs/finance.md) |
-| Sales | 2022 gross sales fell 0.92% while order count rose 0.28%; Germany contributed the largest decline | [KPIs & analysis](docs/sales.md) |
+Original source: [Stitch2400/portfolio](https://github.com/Stitch2400/portfolio)
 
-## HR — Workforce
-
-Combined four sources to report employee records and active headcount by department. Left joins preserve employees with missing descriptive data.
-
-![Employee records and active employees by department](Screenshots/hr_department_summary.png)
-
-[Analytic model JSON](Models/HR%20MODEL/HR_Workforce_Analytics.json)
-
-## Finance — Actual vs Budget
-
-Added a budget-record count and a guarded variance: missing budget produces a blank result, while a recorded zero remains comparable. Coverage is checked at the current grouping level.
-
-The SAC dashboard shows annual KPI cards, monthly budget availability, and actual costs for Corporate cost of goods sold in 2019. Its warning highlights the incomplete budget coverage.
-
-![Finance Actual vs Budget dashboard](Screenshots/sac_finance_overview.png)
-
-[Analytic model JSON](Models/FI%20MODEL/FI_ACTUAL_VS_BUDGET_ANALYTICS.json)
-
-## Sales — Performance Dashboard
-
-Adapted a SAC Story with three KPI cards, monthly gross sales, a customer-location map, and a country table with a comparison chart. Year-filter checks matched Datasphere for 2021 and 2022; incomplete 2023 is excluded from the annual comparison. Both screenshots show 2022.
-
-![SAP Analytics Cloud Sales Performance dashboard for 2022](Screenshots/sac_sales_overview.png)
-
-![2022 sales by country: order count, average order value, and gross sales with a country comparison chart](Screenshots/sac_sales_country_details.png)
-
-[Analytic model JSON](Models/SALES%20MODEL/Sales_Analytic_Model.json) · [Story details and validation](docs/sales.md#sap-analytics-cloud-story)
-
-## Finance dataset note
-
-The large `FI/FinancialTransactions.csv` source dataset is stored as 15 numbered parts in `FI/`. Each part repeats the CSV header; remove repeated headers when combining the parts before loading the complete dataset.
-
-## Explore the project
-
-- **[HR documentation](docs/hr.md), [Finance documentation](docs/finance.md), [Sales documentation](docs/sales.md):** architecture, formulas, assumptions, validation, and reproduction steps.
-- **[Models](Models/):** model exports and saved Finance/Sales Preview configurations.
-- **[Screenshots](Screenshots/):** model diagrams and analytical results.
-- **[HR](HR/), [FI](FI/), [Sales](Sales/):** sample CSV inputs.
-
-Exports contain definitions, not loaded data. A fresh-tenant import has not been tested; Sales also requires remote-source and tutorial dependencies. HR and Finance results were reconciled to local CSVs; Sales checks cover exported formulas and screenshot arithmetic.
-
-## Data & attribution
-
-This learning project uses public [SAP sample content](https://github.com/SAP-samples/datasphere-content/tree/main/SAP_Sample_Content). All 10 included CSVs were matched to upstream content after encoding and whitespace normalization. See [third-party notices](THIRD_PARTY_NOTICES.md) and the included [Apache-2.0 license](LICENSES/Apache-2.0.txt).
-
+## Transfer status
+The project READMEs and available written project documentation have been copied into their respective folders. The complete original asset sets (models, CSV datasets, screenshots, notebooks, figures, dependency files and licenses) have not all been mirrored. Use the original source links for those files until the remaining assets are transferred.
