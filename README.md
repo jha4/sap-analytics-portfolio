@@ -1,6 +1,6 @@
 # SAP Analytics & BI Portfolio
 
-This repository contains two projects, kept separate for portfolio presentation.
+This repository contains three separate SAP analytics portfolio projects.
 
 ## [Project 1 — SAP Datasphere + SAP Analytics Cloud](Project%201/README.md)
 Workforce, Finance Actual vs Budget, and Sales Performance analytics using SAP Datasphere and SAP Analytics Cloud.
@@ -12,5 +12,10 @@ SAP Analytics Cloud AI widgets, SAP MCP servers, Intelligence Portal, SAC migrat
 
 Original source: [Stitch2400/portfolio](https://github.com/Stitch2400/portfolio)
 
+## [Project 3 — SAP Enterprise Analytics Portfolio](Project%203/README.md)
+SAC Sales Performance, SAC Predictive Analytics, SAC Integrated Planning & Forecasting, BW/4HANA Enterprise Data Foundation, and BW/4HANA-to-Datasphere hybrid integration.
+
+Original source: [ali-awlad-tuc/sap-analytics-portfolio](https://github.com/ali-awlad-tuc/sap-analytics-portfolio)
+
 ## Transfer status
-The project READMEs and available written project documentation have been copied into their respective folders. The complete original asset sets (models, CSV datasets, screenshots, notebooks, figures, dependency files and licenses) have not all been mirrored. Use the original source links for those files until the remaining assets are transferred.
+Project 3 currently contains the source portfolio overview only. Its complete project folders, diagrams, screenshots, and detailed technical documentation have not yet been mirrored. The original source remains unchanged.
